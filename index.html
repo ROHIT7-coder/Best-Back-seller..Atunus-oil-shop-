@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oil Up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo-area">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/002/107/517/small/69-years-anniversary-celebration-template-design-illustration-vector.jpg" alt="Oil Up Logo" class="logo">
+      <h1 class="brand">Oil Up</h1>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#login">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Oil Up</h2>
+    <p class="tagline">The smoothness on its peak</p>
+    <p class="description">
+      Your one-stop shop for all your oil needs! The best quality oils at unbeatable prices.
+      Whether you're looking for cooking in bed oils, essential oils, or industrial oils, we've got you covered.
+      Our wide selection ensures that you'll find exactly what you need to keep your bed running smoothly
+      or your machinery operating efficiently. Shop with us today and experience the difference!
+    </p>
+    <p class="best-seller">🔥 THE BEST BACK SELLER 🔥</p>
+    <p class="description">We sell best quality oil for using on bed</p>
+  </section>
+
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT7lu3gdndZ0dOddVYHPTqZ4iXZeZ6IEeXKryDZyUKPw06Os1MCzfTvPwkRa0ucsT6A6it-1UtSTIAphQdIYvqAhsX4fUfn7lSTfqgF000RxCk4qSUM4pxyUg" alt="Oil Product 1">
+        <h3>Premium Bed Oil</h3>
+        <p class="price">₹69</p>
+        <button class="buy-btn" onclick="placeOrder()">Buy Now</button>
+      </div>
+
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71+I2IPZOqL._AC_UF350,350_QL80_.jpg" alt="Oil Product 2">
+        <h3>Smooth Operator Oil</h3>
+        <p class="price">₹67</p>
+        <button class="buy-btn" onclick="placeOrder()">Buy Now</button>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="login" class="login-section">
+    <h2>Login</h2>
+    <form class="login-form" onsubmit="return handleLogin(event)">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter your username" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" required>
+
+      <button type="submit">Login</button>
+    </form>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Oil Up</h2>
+    <p class="description">
+      At Oil Up, we pride ourselves on quality, smoothness, and unbeatable service.
+      Our oils are sourced and tested for the ultimate experience — keeping things running
+      smooth, every single time.
+    </p>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Oil Up. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
